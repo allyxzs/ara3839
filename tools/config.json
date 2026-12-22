@@ -1,0 +1,33 @@
+{
+ "n": 3839,
+ "name": "Braille Starter Guide",
+ "function": "interactive guide to braille & tactile relief good practices with examples and frequently asked questions",
+ "palette": "#e2e8f0",
+ "layout": "orbit",
+ "port": 38390,
+ "defaults": [
+  15.0,
+  42.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  630.0,
+  45.0,
+  0.67,
+  10.5
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 10 #e2e8f058 34 24 52 52 74 #e2e8f074 91 66 102 88 110\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M84 22 #e2e8f070 40 62 48 52 56\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"6\" opacity=\".65\"/></svg>"
+}
